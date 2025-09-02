@@ -1,0 +1,47 @@
+h3{
+    text-align: center;
+}
+
+blockquote{
+    text-align: center;
+}
+
+img{
+    display: block;
+    margin: 0 auto;
+    border-radius: 25px;
+    padding: 20px;
+    width: 200px;
+    height: 10px px;
+}
+
+table{
+    text-align: center;
+    border: 1;
+    padding: 10;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+    background-color:#AFDDE5;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th{
+    background-color: #024950;
+    text-align: center;
+}
+
+td{
+    text-align: center;
+}
+
+tr{
+    text-align: center;
+}
